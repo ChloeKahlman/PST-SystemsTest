@@ -8,48 +8,49 @@ const unsigned int DCCswitch2 = 0b10000010;
 const unsigned int DCCswitch3 = 0b10000100;
 const unsigned int DCCswitch4 = 0b10001000;
 
-const int switchwait = 1500;
+const int switchwait = 3000;
+const int repetitions = 1;
 
 void changeSwitch1(bool inwards) {
   if (inwards) {
-    DCC_send_command(DCCaddress_decoder, DCCswitch1, 1);
-    DCC_send_command(DCCaddress_decoder, DCCswitchidle, 1);
+    DCC_send_command(DCCaddress_decoder, DCCswitch1, repetitions);
+    DCC_send_command(DCCaddress_decoder, DCCswitchidle, repetitions);
     Serial.println("STATUS: Switch 1 changed inward");
   } else {
-    DCC_send_command(DCCaddress_decoder, DCCswitch1, 1);
+    DCC_send_command(DCCaddress_decoder, DCCswitch1, repetitions);
     Serial.println("STATUS: Switch 1 changed outward");
   }
 }
 
 void changeSwitch2(bool inwards) {
   if (inwards) {
-    DCC_send_command(DCCaddress_decoder, DCCswitch2, 1);
+    DCC_send_command(DCCaddress_decoder, DCCswitch2, repetitions);
     Serial.println("STATUS: Switch 2 changed inward");
   } else {
-    DCC_send_command(DCCaddress_decoder, DCCswitch2, 1);
-    DCC_send_command(DCCaddress_decoder, DCCswitchidle, 1);
+    DCC_send_command(DCCaddress_decoder, DCCswitch2, repetitions);
+    DCC_send_command(DCCaddress_decoder, DCCswitchidle, repetitions);
     Serial.println("STATUS: Switch 2 changed outward");
   }
 }
 
 void changeSwitch3(bool inwards) {
   if (inwards) {
-    DCC_send_command(DCCaddress_decoder, DCCswitch3, 1);
-    DCC_send_command(DCCaddress_decoder, DCCswitchidle, 1);
+    DCC_send_command(DCCaddress_decoder, DCCswitch3, repetitions);
+    DCC_send_command(DCCaddress_decoder, DCCswitchidle, repetitions);
     Serial.println("STATUS: Switch 3 changed inward");
   } else {
-    DCC_send_command(DCCaddress_decoder, DCCswitch3, 1);
+    DCC_send_command(DCCaddress_decoder, DCCswitch3, repetitions);
     Serial.println("STATUS: Switch 3 changed outward");
   }
 }
 
 void changeSwitch4(bool inwards) {
   if (inwards) {
-    DCC_send_command(DCCaddress_decoder, DCCswitch4, 1);
-    DCC_send_command(DCCaddress_decoder, DCCswitchidle, 1);
+    DCC_send_command(DCCaddress_decoder, DCCswitch4, repetitions);
+    DCC_send_command(DCCaddress_decoder, DCCswitchidle, repetitions);
     Serial.println("STATUS: Switch 4 changed inward");
   } else {
-    DCC_send_command(DCCaddress_decoder, DCCswitch4, 1);
+    DCC_send_command(DCCaddress_decoder, DCCswitch4, repetitions);
     Serial.println("STATUS: Switch 4 changed outward");
   }
 }

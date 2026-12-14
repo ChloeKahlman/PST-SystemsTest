@@ -1,7 +1,7 @@
 #define DATAPIN 16
 #define ENABLEPIN 17
 
-const unsigned int DCCaddress_decoder = 0x06;
+const unsigned int DCCaddress_decoder = 0x0E;
 const unsigned int DCCswitchidle = 0b10000000;
 const unsigned int DCCswitch1 = 0b10000001;
 const unsigned int DCCswitch2 = 0b10000010;
